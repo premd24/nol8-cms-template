@@ -35,7 +35,7 @@
         "jquery": "^4.0.0",
         "lottie-web": "^5.13.0",
         "quill": "2.0.3",
-        "sweetalert2": "^11.26.24"
+        "sweetalert2": "^11.26.26"
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.5"
