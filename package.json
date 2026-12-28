@@ -38,6 +38,6 @@
         "sweetalert2": "^11.26.29"
     },
     "optionalDependencies": {
-        "@laravel/multiplex": "^0.4.5"
+        "@laravel/multiplex": "^0.4.6"
     }
 }
